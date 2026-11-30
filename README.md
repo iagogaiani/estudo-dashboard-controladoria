@@ -7,9 +7,9 @@
 ![DAX](https://img.shields.io/badge/DAX-23_medidas-0F4C81)
 ![Dados](https://img.shields.io/badge/Dados-fict%C3%ADcios-lightgrey)
 
-**[Abrir o dashboard interativo](COLAR_AQUI_O_LINK_DO_PBI_SERVICE)**
-
 ![Dashboard XPBucks](imagens/dashboard.png)
+
+[Assista à demonstração](https://www.youtube.com/watch?v=XtNdaAQkpDY)
 
 </div>
 
