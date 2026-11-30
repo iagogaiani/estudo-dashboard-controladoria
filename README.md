@@ -27,7 +27,7 @@ Atuar como Analista Jr. de Controladoria, atendendo ao pedido da Gerente da Cont
 
 ## Como foi construído
 
-1. **Power Query:** as abas do dataset em Excel foram limpas e transformadas. Todas as abas referentes a lançamentos, `fOrcamento` e `fPrevisao` foram transformados e unidos em uma única tabela fato (`fValores`), com uma coluna `Cenario`. A tabela calendário (`dCalendario`) foi gerada por código fornecido no curso, porém mantive somente as colunas usadas nos visuais.
+1. **Power Query:** as abas do dataset em Excel foram limpas e transformadas. Todas as abas referentes a lançamentos, `fOrcamento` e `fPrevisao` foram unidas em uma única tabela fato (`fValores`), com uma coluna `Cenario`. A tabela calendário (`dCalendario`) foi gerada por código fornecido no curso, porém mantive somente as colunas usadas nos visuais.
 2. **Modelagem:** uma tabela fato e três dimensões, ligadas por relacionamentos de um para muitos (conforme imagem abaixo).
 3. **DAX:** Foram criadas 23 medidas, apoiadas por duas tabelas auxiliares `auxAnoGrafico` e `auxComparativo`. Você pode encontrá-las em [`medidas-dax.md`](power_bi/medidas_dax.md).
 4. **Visuais:** filtros de comparativo, localidade e temporais; cartões para indicadores; matriz para DRE; gráficos de linha e de colunas para análises de desempenho do lucro líquido; bookmarks para alternar entre gráficos; e título dinâmico que reflete os filtros aplicados.
