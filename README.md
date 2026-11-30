@@ -15,11 +15,11 @@
 
 ## Contexto
 
-A **XPBucks** é uma rede de cafeterias com unidades em São Paulo, Florianópolis e Rio de Janeiro. Ela se destaca na venda de cafés premium em grãos e oferece serviços corporativos, como estações de café personalizadas para eventos e escritórios. Atualmente, todas os relatórios são feitos em Excel, tornando as análises mensais e apresentações à diretoria mais onerosas.
+A **XPBucks** é uma rede de cafeterias com unidades em São Paulo, Florianópolis e Rio de Janeiro. Ela se destaca na venda de cafés premium em grãos e oferece serviços corporativos, como estações de café personalizadas para eventos e escritórios. Atualmente, todos os relatórios são feitos em Excel, tornando as análises mensais e apresentações à diretoria mais onerosas.
 
 ## O desafio
 
-Atuar como Analista Jr. de Controladoria, atendendo ao pedido da Gerente da Controladoria de desenvolver um dashboard que mostrasse, de forma clara, como estavam a **receita bruta, a margem de contribuição, as despesas operacionais e o resultado líquido em relação ao forecast**. Além disso, era necessário:
+Atuar como Analista Jr. de Controladoria, atendendo ao pedido da Gerente da Controladoria para desenvolver um dashboard que mostre, de forma clara, como estão a **receita bruta, a margem de contribuição, as despesas operacionais e o resultado líquido em relação ao forecast**. Além disso, é necessário:
 
 - ser possível analisar o desempenho **por filial**;
 - conter dados de jan/2021 a dez/2023 (o realizado vai de jan/2021 a mai/2023, e o orçado e o previsto vão até dez/2023); 
