@@ -83,6 +83,6 @@ Ao longo do projeto, tomei liberdade de realizar algumas alterações no exemplo
 
 **Iago Gaiani** · Administrador de Empresas com foco em Análise de Dados
 
-[LinkedIn](COLE_AQUI) · [GitHub](COLE_AQUI)
+[LinkedIn](www.linkedin.com/in/iagogaiani) · [GitHub](https://github.com/iagogaiani)
 
 </div>
