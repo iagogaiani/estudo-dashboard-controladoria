@@ -9,7 +9,7 @@
 
 **[Abrir o dashboard interativo](COLAR_AQUI_O_LINK_DO_PBI_SERVICE)**
 
-![Dashboard XPBucks](imagens/dashboard.png)
+![Dashboard XPBucks](dashboard.png)
 
 </div>
 
@@ -34,7 +34,7 @@ Atuar como Analista Jr. de Controladoria, atendendo ao pedido da Gerente da Cont
 
 <div align="center">
   
-![Modelo de dados](imagens/modelo-dados.png)
+![Modelo de dados](modelo_dados.png)
 
 </div>
 
